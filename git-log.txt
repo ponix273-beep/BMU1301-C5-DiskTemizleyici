@@ -1,0 +1,6 @@
+58fae3e 2026-12-13T19:14:24+03:00 Complete Heilmeier proposal and map retrospective plan to recorded experiments
+e2e490e 2026-12-13T19:00:00+03:00 Record Ubuntu evidence, virtual displays and validated demonstration
+342e272 2026-12-13T18:49:28+03:00 Add live walkthrough and mid-transfer recovery check
+172f9b5 2026-12-13T18:41:31+03:00 Document demo and exercise consent, file changes, permissions and capacity faults
+874ff48 2026-12-13T18:38:14+03:00 Measure paired walks and demonstrate live descriptors and link counts
+456d2dd 2026-12-13T18:37:33+03:00 Add physical FTS and getdents64 walks with Turkish preview and GIO trash

@@ -1,0 +1,5 @@
+/scan
+__pycache__/
+*.pyc
+evidence/pilot.txt
+evidence/live.txt
